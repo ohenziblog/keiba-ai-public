@@ -24,3 +24,7 @@ uv run pytest
 5. 同じ考え方を Lean 4 でも証明する（`proofs/NoLeak.lean`）
 
 `rating.py` は、対戦相手の強さを加味した実力の点数（Elo を多頭立てに広げたもの）です。
+
+## ライセンス
+
+MIT License（`LICENSE`）
